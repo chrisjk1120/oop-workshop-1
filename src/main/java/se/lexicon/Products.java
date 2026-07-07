@@ -2,8 +2,8 @@ package se.lexicon;
 
 public class Products {
     private String productName;
-    int inStock=0;
-    private double price;
+    private int inStock=0;
+    private int price;
     private int productId;
 
     ProductType type=ProductType.INVALIDTYPE;
@@ -16,7 +16,7 @@ public class Products {
     public void setProductName(String productName){
         this.productName=productName;
     }
-    public Products(String name,int inStock,double priceSek){
+    public Products(String name,int inStock,int priceSek){
         this.setProductName(name);
         this.price=priceSek;
         this.inStock=inStock;
@@ -24,11 +24,11 @@ public class Products {
     }
     public int getId() { return this.productId; }
     public void setId(int id) { this.productId = id;}
-    public void setPrice(double price)
+    public void setPrice(int price)
     {
         this.price=price;
     }
-    public double getPrice()
+    public int getPrice()
     {
         return this.price;
     }
@@ -41,6 +41,11 @@ public class Products {
     }
 
 
+    public void setInStock(int inStock) {
+        this.inStock = inStock;
+    }
 
-
+    public int getInStock() {
+        return inStock;
+    }
 }

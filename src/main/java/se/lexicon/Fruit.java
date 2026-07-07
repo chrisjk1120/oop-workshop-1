@@ -1,7 +1,7 @@
 package se.lexicon;
 
 public class Fruit extends Products {
-    String origin="";
+    private String origin="";
 
     public Fruit(String name, int inStock,int priceSek,String origin)
     {
@@ -12,7 +12,7 @@ public class Fruit extends Products {
 
     public void describe()
     {
-        IO.println("[" + super.getId() + "]" + super.getProductName() +"FRUIT from:" + origin + "\t" + super.getPrice());
+        IO.println( super.getProductName() +"FRUIT from:" + origin + "\t" + super.getPrice() +"- InStock: " + super.getInStock() );
     }
 
 

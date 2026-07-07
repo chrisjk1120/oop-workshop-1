@@ -6,9 +6,8 @@ import java.util.Arrays;
 public class Main {
     ArrayList<Products> products = new ArrayList<>();
     static void main() {
-        //products.add(new Snack())
         VendingMachine machine = new VendingMachine();
-        machine.listProducts();
+        machine.listProducts(); // This method is an while(true)-loop wich will continue until 99 is entered.
         }
     }
 

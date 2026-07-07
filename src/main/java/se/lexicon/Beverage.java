@@ -1,7 +1,7 @@
 package se.lexicon;
 
 public class Beverage  extends Products {
-    int volumeMl=0;
+    private int volumeMl=0;
     public Beverage(String name,int inStock,int priceSek, int volume)
     {
         super(name,inStock,priceSek);
@@ -10,6 +10,6 @@ public class Beverage  extends Products {
     }
     public void describe()
     {
-        IO.println("[" + super.getId() + "]" +  super.getProductName() +"BEVERAGE " + this.volumeMl + "ml" + "\t" + super.getPrice()+"SEK");
+        IO.println( super.getProductName() +"BEVERAGE " + this.volumeMl + "ml" + "\t" + super.getPrice()+"SEK - InStock:" + super.getInStock());
     }
 }

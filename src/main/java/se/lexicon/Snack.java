@@ -10,6 +10,6 @@ public class Snack extends Products {
             }
     public void describe()
     {
-        IO.println(super.getProductName() +"SNACK "+ this.weightGrams + "grams" + "\t" + super.getPrice()+"SEK");
+        IO.println(super.getProductName() +"SNACK "+ this.weightGrams + "grams" + "\t" + super.getPrice()+"SEK - InStock:" + super.getInStock());
     }
 }
